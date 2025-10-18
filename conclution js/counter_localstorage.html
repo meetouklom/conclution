@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Counter with Local Storage</title>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (!localStorage.getItem('counter')) {
+        localStorage.setItem('counter', 0);
+      }
+
+      document.querySelector('h1').innerHTML = localStorage.getItem('counter');
+
+      document.querySelector('button').onclick = () => {
+        let counter = parseInt(localStorage.getItem('counter'));
+        counter++;
+        localStorage.setItem('counter', counter);
+        document.querySelector('h1').innerHTML = counter;
+      };
+    });
+  </script>
+</head>
+<body>
+  <h1>0</h1>
+  <button>Count</button>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Toggle Message</title>
+  <script>
+    function toggleMessage() {
+      const header = document.querySelector('h1');
+      if (header.innerHTML === 'Hello') {
+        header.innerHTML = 'Goodbye';
+      } else {
+        header.innerHTML = 'Hello';
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1>Hello</h1>
+  <button onclick="toggleMessage()">Click Me</button>
+</body>
+</html>
